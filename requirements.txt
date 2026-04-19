@@ -1,0 +1,3 @@
+Nuitka==2.8.9
+zstandard==0.25.0
+ordered-set==4.1.0

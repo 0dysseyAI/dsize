@@ -1,0 +1,16 @@
+# Build artifacts
+linux-build/
+dsize.build/
+dsize.dist/
+dsize.onefile-build/
+dsize
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Project specific exclusions
+old-no-use/
