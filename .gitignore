@@ -1,9 +1,7 @@
 # Build artifacts
-linux-build/
 dsize.build/
 dsize.dist/
 dsize.onefile-build/
-dsize
 
 # Python
 __pycache__/
